@@ -4,6 +4,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 from scipy.sparse import csr_matrix
 from sklearn.neighbors import NearestNeighbors
 # Loading the Dataset
+# Loading the Dataset
 df = pd.read_excel("dataset for project.xlsx")
 print(df)
 # Cleaning the data
